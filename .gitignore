@@ -1,0 +1,6 @@
+data/
+.venv/
+__pycache__/
+.pytest_cache/
+# personal reading notes, not part of the submission
+guide/
