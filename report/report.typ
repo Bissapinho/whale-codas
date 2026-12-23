@@ -18,8 +18,7 @@
 #align(center)[
   #text(size: 15.5pt, weight: "bold")[How many coda types do sperm whales have? \ A count that depends on the method]
   #v(0.1em)
-  #text[Alexandre Galle] · Advanced Machine Learning, DSBA, CentraleSupélec \
-  Code: #link("https://github.com/Bissapinho/whale-codas")
+  #text[Alexandre Galle] · Advanced Machine Learning, DSBA, CentraleSupélec
 ]
 
 #block(stroke: 0.8pt + red-ink, inset: 7pt, width: 100%, text(fill: red-ink, size: 9pt)[
